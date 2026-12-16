@@ -174,6 +174,7 @@ sql/
 >
 > 5. **已定位来源（2026-12-14，依据官方《功能开启》文档）**
 >    - 官方指南：https://doc.iocoder.cn/bpm/
+>      （2026-12-15 起在线文档改用镜像：https://yudao-docs.zerodayai.dev/yudao-docs/）
 >    - SQL 附件：`bpm-2025-10-04.sql.zip`，下载入口 https://t.zsxq.com/150EPtWgV
 >    - 原文限制：「**该 SQL 仅芋道星球成员可使用和商用，否则视为侵权（索赔 100 万，永久追溯）【下载即视为同意】**」
 >    - 官方同时说明：`ACT_` 与 `FLW_` 开头的表由 **Flowable 启动时自动创建**，无需导入
